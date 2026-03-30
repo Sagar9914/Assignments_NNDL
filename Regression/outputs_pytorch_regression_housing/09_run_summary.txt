@@ -1,0 +1,20 @@
+PyTorch Regression Tutorial Summary
+================================
+Device: cuda
+Seed: 42
+Input features: ['Avg. Area Income', 'Avg. Area House Age', 'Avg. Area Number of Rooms', 'Avg. Area Number of Bedrooms', 'Area Population']
+Target: Price
+Train size: 3200
+Validation size: 800
+Test size: 1000
+Batch size: 32
+Epochs requested: 1000
+Best validation loss: 0.082521
+Model architecture: 8 -> 64 -> 32 -> 16 -> 1
+Loss: MSELoss
+Optimizer: Adam, lr=0.001
+Scheduler: ReduceLROnPlateau
+Test MAE: 81920.476562
+Test MSE: 10396006400.000000
+Test RMSE: 101960.808157
+Test R2: 0.915502

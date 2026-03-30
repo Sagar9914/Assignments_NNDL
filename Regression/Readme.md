@@ -12,7 +12,7 @@ The goal is to predict house prices based on different input features.
 
 * Dataset: Housing Price Dataset
 * Source: Kaggle
-* Link: https://www.kaggle.com/datasets/harishkumardatalab/housing-price-prediction
+* Link: https://www.kaggle.com/datasets/huyngohoang/housingcsv
 
 ---
 
@@ -85,7 +85,7 @@ The goal is to predict house prices based on different input features.
 
 ```
 regression/
-│
+│__Output_pytorch_housing
 ├── Housing.csv
 ├── regression.ipynb
 ├── README.md
